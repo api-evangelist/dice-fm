@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DICE is a live music and events ticketing platform (dice.fm) connecting fans to gigs, club nights, festivals, and experiences, with a fan-facing mobile app and a partner platform (MIO) for promoters, venues, and festivals. For partners, DICE exposes a documented but access-gated GraphQL API - the Ticket Holders API at partners-endpoint.dice.fm/graphql - that lets downstream systems query events, tickets and ticket holders, orders and sales, returns and transfers, fans, and venues. API tokens are generated inside MIO and passed as a Bearer authorization header; the API is available to DICE partners rather than as an open self-service developer program.
+DICE is a live‑music and events ticketing platform that connects fans with gigs, club nights, festivals and other experiences through its mobile app and web presence. The service also offers a partner platform (MIO) where promoters, venues and festivals can manage events, tickets and sales. Partners gain access to a gated GraphQL Ticket Holders API (partners-endpoint.dice.fm/graphql) that provides queries for events, tickets, ticket holders, orders, returns, transfers, fans and venues. Access is controlled via API tokens generated in MIO and supplied as Bearer headers, meaning the API is intended for DICE’s B2B partners rather than public developers.
 
 **Areas:** Ticketing · Live Music · Event · GraphQL · Entertainment · Partner API
 
@@ -72,42 +72,63 @@ DICE is a live music and events ticketing platform (dice.fm) connecting fans to 
 
 Everything profiled for DICE is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dice-fm/](https://apis.io/providers/dice-fm/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
 - [DICE Events API](https://apis.io/apis/dice-fm/dice-fm-events-api/) — Query a partner's events through the DICE Ticket Holders GraphQL API - event name, state, start/end datetimes, currency, URL, artists, genres, ticket types,…
 - [DICE Tickets and Ticket Holders API](https://apis.io/apis/dice-fm/dice-fm-tickets-api/) — Retrieve who currently holds a ticket for an event for access management and attendance tracking - ticket code, ticket type, seat, full price, fees,…
 - [DICE Orders and Sales API](https://apis.io/apis/dice-fm/dice-fm-orders-sales-api/) — Query orders and sales to understand event finances and feed sales into business intelligence - purchase timestamp, quantity, sales channel, full price,…
 - [DICE Returns and Transfers API](https://apis.io/apis/dice-fm/dice-fm-returns-transfers-api/) — Track ticket returns and transfers - a Return links a ticket and order with a returned-at timestamp and reason, and a TicketTransfer records tickets and…
 - [DICE Venues API](https://apis.io/apis/dice-fm/dice-fm-venues-api/) — Read venue details attached to events - venue name, type, age limit, address fields, coordinates, and timezone. Venues are resolved through the events they…
+- [DICE API](https://apis.io/apis/dice-fm/dice-fm-api/) — DICE API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [PostAe6Xpxpd7JbResponse](https://apis.io/schemas/dice-fm/dice-fm-post-ae6-xpxpd7-jb-response/)
+- [PostGraphqlRequest](https://apis.io/schemas/dice-fm/dice-fm-post-graphql-request/)
+- [PostGraphqlResponse](https://apis.io/schemas/dice-fm/dice-fm-post-graphql-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dice Fm Context](https://apis.io/jsonld/dice-fm/dice-fm-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DICE API Rules](https://apis.io/rules/dice-fm/dice-fm-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dice Fm Domain Security](https://apis.io/security/dice-fm/dice-fm-domain-security/)
-- [Dice Fm Vulnerability Disclosure](https://apis.io/security/dice-fm/dice-fm-vulnerability-disclosure/)
+- [DICE Domain Security](https://apis.io/security/dice-fm/dice-fm-domain-security/)
+- [DICE Vulnerability Disclosure](https://apis.io/security/dice-fm/dice-fm-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dice Fm Plans Pricing](https://apis.io/plans/dice-fm/dice-fm-plans-pricing/)
+- [DICE Plans Pricing](https://apis.io/plans/dice-fm/dice-fm-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dice Fm Rate Limits](https://apis.io/rate-limits/dice-fm/dice-fm-rate-limits/)
+- [DICE Rate Limits](https://apis.io/rate-limits/dice-fm/dice-fm-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dice Fm Finops](https://apis.io/finops/dice-fm/dice-fm-finops/)
+- [DICE Finops](https://apis.io/finops/dice-fm/dice-fm-finops/)
 
 ## Where to find this API
 
@@ -116,23 +137,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://dice.fm)
 - [Documentation](https://partners-endpoint.dice.fm/graphql/docs/index.html)
 - [Sign up](https://dice.fm/partners)
+- [Support](https://support.dice.fm/)
 - [Blog](https://dice.fm/blog)
+- [Terms of service](https://dice.fm/terms_and_conditions.html)
+- [Privacy policy](https://dice.fm/privacy_policy.html)
 - [GitHub](https://github.com/dicefm)
 
 ## API Evangelist rating
 
-**Kin Score 17.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 2.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -148,13 +172,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
