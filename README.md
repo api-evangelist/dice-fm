@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DICE is a live‑music and events ticketing platform that connects fans with gigs, club nights, festivals and other experiences through its mobile app and web presence. The service also offers a partner platform (MIO) where promoters, venues and festivals can manage events, tickets and sales. Partners gain access to a gated GraphQL Ticket Holders API (partners-endpoint.dice.fm/graphql) that provides queries for events, tickets, ticket holders, orders, returns, transfers, fans and venues. Access is controlled via API tokens generated in MIO and supplied as Bearer headers, meaning the API is intended for DICE’s B2B partners rather than public developers.
+DICE is a live‑music and events ticketing platform that enables fans to discover, purchase, and attend concerts, festivals, club nights, and other live experiences through its mobile app and website. The company also provides a partner platform, MIO, which allows promoters, venues, and festivals to manage events, tickets, sales, and related data. Through a gated GraphQL Ticket Holders API, partners can query event details, ticket inventories, ticket holder information, orders, returns, and transfers, with access secured via API tokens issued in MIO. This description reflects the publicly available information from the DICE website without referencing internal counts.
 
 **Areas:** Ticketing · Live Music · Event · GraphQL · Entertainment · Partner API
 
